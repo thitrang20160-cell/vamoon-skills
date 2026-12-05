@@ -11,7 +11,7 @@
 | **SafeSellAI 跨境侵权排查** | `com.safesellai/safesellai-compliance` | `https://safesellai.com/mcp` | 2.28 亿+ 专利/商标/版权/TRO 库；支持免 Key 免费初筛 + 每日免费额度 |
 | **塞星 SellerStar 跨境ERP** | `com.safesellai/sellerstar-erp` | `https://portal.safesellai.com/mcp` | 25 个工具，Walmart/Ozon/AliExpress/eBay 铺货、暂存闸口、异常自救 |
 | **VaMoon AI浏览器 -跨境电商** | `com.zeyuan-xinyi/vamoon-ai-browser` | `https://zeyuan-xinyi.com/vamoon-mcp` | 加密云中继 + OAuth 2.1，9 站选品、1688 找货、静默多标签采集、视频精读 |
-| **VaMoon 跨境AI生图引擎** | `com.safesellai/vamoon-image` | `https://portal.safesellai.com/mcp-image` | **每天免费 10 图**（北京时间 00:00 重置），支持 ¥99 / 100 图永久加量包 |
+| **VaMoon 跨境AI生图引擎** | `com.safesellai/vamoon-image` | `https://portal.safesellai.com/mcp-image` | 样片预览/规划永久免费，**新用户首图免费（终身限 1 次）**；永久加量包 **¥9.9 / 7 图起**（¥49/35图、¥139/100图、¥689/500图） |
 
 ## 一键安装
 
@@ -56,7 +56,7 @@ npx skills add thitrang20160-cell/vamoon-skills
 | Slug | 名称 | 版本 | 说明 |
 | --- | --- | --- | --- |
 | `vamoon-ai-browser` | VaMoon AI浏览器 -跨境电商 | `v1.2.1` | Control the user's local VaMoon AI浏览器 -跨境电商 desktop app via MCP for cross-border e-commerc… |
-| `vamoon-tension-image-free` | vamoon-tension-image-free | `v1.0.0` | High-tension cross-border e-commerce product visual starter skill & VaMoon Cloud Image MCP… |
+| `vamoon-tension-image-free` | vamoon-tension-image-free | `v1.0.1` | High-tension cross-border e-commerce product visual starter skill & VaMoon Cloud Image MCP… |
 
 ## License
 
