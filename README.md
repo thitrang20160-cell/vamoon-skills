@@ -1,4 +1,4 @@
-# VaMoon & SafeSellAI 跨境电商全栈 Agent Skills 合集（25 Skills · 4 MCP Servers）
+# VaMoon & SafeSellAI 跨境电商全栈 Agent Skills 合集（26 Skills · 4 MCP Servers）
 
 由 **中山万木生光人工智能科技有限公司（VaMoon AI）** 打造的跨境电商全链路 AI Agent 技能套件，涵盖 **侵权合规排查（SafeSellAI）**、**多平台 AI 铺货与 ERP（塞星 SellerStar）**、**可见 AI 电商浏览器（VaMoon AI Browser）** 及 **高张力商品图生成体验版（VaMoon Image Engine）**。
 
@@ -19,7 +19,7 @@
 npx skills add thitrang20160-cell/vamoon-skills
 ```
 
-## 完整技能清单（共 25 项）
+## 完整技能清单（共 26 项）
 
 ### 1. SafeSellAI 跨境侵权合规（18 项）
 | Slug | 名称 | 版本 | 说明 |
@@ -57,6 +57,11 @@ npx skills add thitrang20160-cell/vamoon-skills
 | --- | --- | --- | --- |
 | `vamoon-ai-browser` | VaMoon AI浏览器 -跨境电商 | `v1.2.1` | Control the user's local VaMoon AI浏览器 -跨境电商 desktop app via MCP for cross-border e-commerc… |
 | `vamoon-tension-image-free` | vamoon-tension-image-free | `v1.0.1` | High-tension cross-border e-commerce product visual starter skill & VaMoon Cloud Image MCP… |
+
+### 4. 通用 AI Agent 自进化与记忆治理（1 项）
+| Slug | 名称 | 版本 | 说明 |
+| --- | --- | --- | --- |
+| `self-improvement-loop` | AI自进化闭环-踩坑复盘与索引 | `v1.0.0` | Read-before-act self-improvement loop for AI agents: pre-task .learnings/INDEX.md lookup, … |
 
 ## License
 
