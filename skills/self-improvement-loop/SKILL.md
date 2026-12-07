@@ -1,11 +1,14 @@
 ---
 name: self-improvement-loop
 display_name: "AI自进化闭环-踩坑复盘与索引"
+display_name_en: "Self-Improvement Loop"
 version: "1.0.0"
 license: MIT
 author: "VaMoon AI"
 homepage: "https://github.com/thitrang20160-cell/vamoon-skills/tree/main/skills/self-improvement-loop"
 description: "Read-before-act self-improvement loop for AI agents: pre-task .learnings/INDEX.md lookup, 3-tier capture (note / learning / claim), anti-bloat negative list, 90-day non-destructive archive, and 3x2x30 promotion rules. Zero hooks or companion dependencies. 当用户纠正你（不对/其实是）、命令或接口失败、发现更好做法、知识过期或开工前检索历史教训时使用。Triggers: correction, learnings, 踩坑, 教训, 复盘。"
+description_zh: "补齐 AI Agent 自进化缺失的“读取闭环”：开工前检索 .learnings/INDEX.md、三档分级记录（note/learning/claim）、负面清单防膨胀与脱敏、90天无损归档及 3×2×30 晋升规则。零 Hook 零依赖，可独立使用或作为 self-improvement 增强层。"
+description_en: "Read-before-act self-improvement loop for AI agents with pre-task .learnings/INDEX.md lookup, 3-tier capture (note/learning/claim), anti-bloat negative list, 90-day non-destructive archive, and 3x2x30 promotion rules. Zero hooks or companion dependencies."
 tags:
   - self-improvement
   - agent-memory
