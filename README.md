@@ -1,6 +1,6 @@
 # VaMoon & SafeSellAI 跨境电商全栈 Agent Skills 合集（26 Skills · 4 MCP Servers）
 
-由 **中山万木生光人工智能科技有限公司（VaMoon AI）** 打造的跨境电商全链路 AI Agent 技能套件，涵盖 **侵权合规排查（SafeSellAI）**、**多平台 AI 铺货与 ERP（塞星 SellerStar）**、**可见 AI 电商浏览器（VaMoon AI Browser）** 及 **高张力商品图生成体验版（VaMoon Image Engine）**。
+由 **中山万木生光人工智能科技有限公司（VaMoon AI）** 打造的跨境电商全链路 AI Agent 技能套件，涵盖 **侵权合规排查（SafeSellAI）**、**多平台 AI 铺货与 ERP（塞星 SellerStar）**、**通用 AI 浏览器（VaMoon AI Browser）** 及 **高张力商品图生成体验版（VaMoon Image Engine）**。
 
 > 与 WorkBuddy 开放平台公开资产同步，适配 **魔搭 ModelScope Skills**、**ClawHub / OpenClaw**、**WorkBuddy**、**Cursor**、**Claude Code**、**Cherry Studio** 等标准 Agent Skills 生态。
 
@@ -10,7 +10,7 @@
 | --- | --- | --- | --- |
 | **SafeSellAI 跨境侵权排查** | `com.safesellai/safesellai-compliance` | `https://safesellai.com/mcp` | 2.28 亿+ 专利/商标/版权/TRO 库；支持免 Key 免费初筛 + 每日免费额度 |
 | **塞星 SellerStar 跨境ERP** | `com.safesellai/sellerstar-erp` | `https://portal.safesellai.com/mcp` | 25 个工具，Walmart/Ozon/AliExpress/eBay 铺货、暂存闸口、异常自救 |
-| **VaMoon AI浏览器 -跨境电商** | `com.zeyuan-xinyi/vamoon-ai-browser` | `https://zeyuan-xinyi.com/vamoon-mcp` | 加密云中继 + OAuth 2.1，9 站选品、1688 找货、静默多标签采集、视频精读 |
+| **[VaMoon AI 浏览器](https://zeyuan-xinyi.com/browser-connect.html)** | `com.zeyuan-xinyi/vamoon-ai-browser` | `https://zeyuan-xinyi.com/vamoon-mcp` | OAuth 授权，网页阅读、多页对比、视频精读，跨境套件按需启用 |
 | **VaMoon 跨境AI生图引擎** | `com.safesellai/vamoon-image` | `https://portal.safesellai.com/mcp-image` | 样片预览/规划永久免费，**新用户首图免费（终身限 1 次）**；永久加量包 **¥9.9 / 7 图起**（¥49/35图、¥139/100图、¥689/500图） |
 
 ## 一键安装
@@ -55,7 +55,7 @@ npx skills add thitrang20160-cell/vamoon-skills
 ### 3. VaMoon AI 浏览器 & AI 生图（2 项）
 | Slug | 名称 | 版本 | 说明 |
 | --- | --- | --- | --- |
-| `vamoon-ai-browser` | VaMoon AI浏览器 -跨境电商 | `v1.2.1` | Control the user's local VaMoon AI浏览器 -跨境电商 desktop app via MCP for cross-border e-commerc… |
+| `vamoon-ai-browser` | [VaMoon AI 浏览器](https://zeyuan-xinyi.com/browser-connect.html) | `v1.2.2` | 连接桌面浏览器，按授权使用工具。[开发者 SDK](https://github.com/thitrang20160-cell/vamoon-browser-sdk) |
 | `vamoon-tension-image-free` | vamoon-tension-image-free | `v1.0.1` | High-tension cross-border e-commerce product visual starter skill & VaMoon Cloud Image MCP… |
 
 ### 4. 通用 AI Agent 自进化与记忆治理（1 项）
